@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Drink Group Project</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      background-color: #f8f9fa;
+    }
+    .drink-card {
+      min-height: 250px;-
+    }
+  </style>
+</head>
+<body>
+
+<div class="container mt-4">
+
+  <div class="row mb-4">
+    <div class="col-md-8">
+      <input id="searchInput" type="text" class="form-control" placeholder="Search drink name...">
+    </div>
+    <div class="col-md-1">
+      <button class="btn btn-primary w-100" onclick="searchDrink()">Search</button>
+    </div>
+  </div>
+
+  <div class="row">
+
+    <!-- Drink Cards Column -->
+    <div class="col-md-8">
+      <div class="row" id="drinkContainer"></div>
+    </div>
+
+    <!-- Add to Group Column -->
+    <div class="col-md-4">
+      <div class="card">
+        <div class="card-header bg-success text-white">
+          Added to Group (<span id="drinkCount">0</span>/7)
+        </div>
+        <ul class="list-group list-group-flush" id="groupList"></ul>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- Modal -->
+<div class="modal" id="drinkModal" tabindex="-1" role="dialog">
+  <div class="modal-dialog">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title" id="modalTitle"></h5>
+        <button class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body" id="modalBody"></div>
+
+    </div>
+  </div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
